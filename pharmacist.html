@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharmacist Description & Supervision | Nuvira Health Institute</title>
+  <meta name="description" content="Registered pharmacist profiles, PCI registration numbers, academic qualifications, duty shifts, and medication dispensing responsibilities." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/creative.css" />
+  <link rel="stylesheet" href="css/dropdown.css" />
+  <link rel="stylesheet" href="css/section-bgs.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body data-page="pharmacist">
+  <div id="site-top"></div>
+
+  <main id="main-content">
+    <section class="page-hero sec-bg sec-bg-doctors">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Pharmacist</span></div>
+        <span class="eyebrow">Licensed Supervision</span>
+        <h1>Pharmacist Description &amp; Duty Roster</h1>
+        <p>All prescription dispensing and cold-chain storage operations are supervised by registered pharmacists across morning, evening, and night shifts. Edit profiles in <code>js/data/pharmacy.js</code>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-3" id="pharmacistGrid" data-stagger></div>
+      </div>
+    </section>
+
+    <section class="section section-surface">
+      <div class="container" style="max-width:860px;">
+        <div class="card" data-reveal="up">
+          <span class="eyebrow">Core Responsibilities</span>
+          <h2>Standard Pharmacist Duties &amp; Safety Checks</h2>
+          <p class="small muted" style="margin-bottom:1rem;">Factual description of pharmacy supervision and patient safety practices:</p>
+          <ul class="check-list" id="pharmacistDutiesList"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config/hospital.js" defer></script>
+  <script src="js/data/doctors.js" defer></script>
+  <script src="js/data/rates.js" defer></script>
+  <script src="js/data/pharmacy.js" defer></script>
+  <script src="js/utils/helpers.js" defer></script>
+  <script src="js/utils/animations.js" defer></script>
+  <script src="js/components/command-palette.js" defer></script>
+  <script src="js/components/creative.js" defer></script>
+  <script src="js/components/layout.js" defer></script>
+  <script src="js/pages/pharmacy.js" defer></script>
+</body>
+</html>

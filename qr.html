@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website QR Code & Counter Poster | Nuvira Health Institute</title>
+  <meta name="description" content="Official scannable QR code for quick mobile access to doctors, drug license details, pharmacist roster, stock updates, and contacts." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/creative.css" />
+  <link rel="stylesheet" href="css/dropdown.css" />
+  <link rel="stylesheet" href="css/section-bgs.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body data-page="qr">
+  <div id="site-top"></div>
+
+  <main id="main-content">
+    <section class="page-hero sec-bg sec-bg-campus">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Website QR</span></div>
+        <span class="eyebrow">Counter Display QR</span>
+        <h1>Website QR Code &amp; Printable Standee</h1>
+        <p>Print and display this scannable QR code at the reception or pharmacy counter so patients can instantly open License, Pharmacist, Stock Update, Doctors, and Contact details on their phones.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container layout-sidebar">
+        <!-- Printable QR Poster Card -->
+        <div class="qr-poster" data-reveal="scale">
+          <span class="eyebrow" style="margin-bottom:0.5rem;">Scan with Any Phone Camera</span>
+          <h2 style="font-size:1.38rem;color:#074452;margin-bottom:0.25rem;">Nuvira Health Institute</h2>
+          <p class="small" style="color:#425a62;margin:0;">Doctors · Drug License · Pharmacist · Stock Update · Contact</p>
+
+          <div class="qr-frame">
+            <img id="qrCodeImg" src="assets/website-qr.png" alt="Scannable QR code for Nuvira Health Institute website" width="240" height="240" />
+          </div>
+
+          <p class="xs tabular" id="qrWebsiteUrl" style="word-break:break-all;font-weight:600;color:#074452;margin-bottom:1.1rem;">
+            https://nuvira-health-institute.vercel.app/
+          </p>
+
+          <div class="no-print" style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.6rem;">
+            <a id="qrDownloadLink" href="assets/website-qr.png" download="nuvira-health-website-qr.png" class="btn btn-primary btn-sm">Download QR PNG</a>
+            <button type="button" onclick="window.print()" class="btn btn-secondary btn-sm">Print Counter Poster</button>
+            <button type="button" id="qrCopyBtn" class="btn btn-soft btn-sm">Copy Website URL</button>
+          </div>
+        </div>
+
+        <!-- Custom QR Generator / Instructions -->
+        <aside class="card no-print" data-reveal="up">
+          <span class="eyebrow">Custom URL</span>
+          <h3>Generate QR for Your Own Domain</h3>
+          <p class="small muted" style="margin-bottom:1rem;">If you later connect a custom domain (e.g., <code>https://yourhospital.in</code>), paste it below to preview and download an updated QR image.</p>
+
+          <div class="form-field" style="margin-bottom:0.85rem;">
+            <label class="form-label" for="qrCustomUrl">Website URL (https://…)</label>
+            <input type="url" id="qrCustomUrl" class="input" placeholder="https://nuvira-health-institute.vercel.app/" />
+          </div>
+          <button type="button" id="qrGenerateBtn" class="btn btn-primary btn-sm">Update QR Preview</button>
+
+          <hr class="divider" />
+          <h4 style="font-size:0.95rem;">How to Replace Default QR Permanently</h4>
+          <p class="xs muted">Replace <code>assets/website-qr.png</code> with your downloaded PNG (same filename) and update <code>qr.websiteUrl</code> in <code>js/data/pharmacy.js</code>.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config/hospital.js" defer></script>
+  <script src="js/data/doctors.js" defer></script>
+  <script src="js/data/rates.js" defer></script>
+  <script src="js/data/pharmacy.js" defer></script>
+  <script src="js/utils/helpers.js" defer></script>
+  <script src="js/utils/animations.js" defer></script>
+  <script src="js/components/command-palette.js" defer></script>
+  <script src="js/components/creative.js" defer></script>
+  <script src="js/components/layout.js" defer></script>
+  <script src="js/pages/pharmacy.js" defer></script>
+</body>
+</html>

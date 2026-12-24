@@ -40,6 +40,8 @@ Ye structure **factual transparency & ethical communication** principles (Mahara
 | Website tab icon | `assets/favicon.svg` |
 | Header, logo, menu links, emergency strip & buttons (plain HTML) | `components/header.html` |
 | Footer links, address, contacts, disclaimer & copyright (plain HTML) | `components/footer.html` |
+| Drug License numbers, License Name, Address, Pharmacist, Stock & QR URL | `js/data/pharmacy.js` |
+| Dropdown styling & QR poster card | `css/dropdown.css` |
 | Header / Footer auto-loader script | `js/components/layout.js` |
 
 ---

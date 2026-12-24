@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>License Details — Drug License Number, Name & Address | Nuvira Health Institute</title>
+  <meta name="description" content="Official Drug License numbers (Form 20, Form 21, Form 20B), License Name, issuing authority, and registered premises address." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/creative.css" />
+  <link rel="stylesheet" href="css/dropdown.css" />
+  <link rel="stylesheet" href="css/section-bgs.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body data-page="license">
+  <div id="site-top"></div>
+
+  <main id="main-content">
+    <section class="page-hero sec-bg sec-bg-compliance">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>License</span></div>
+        <span class="eyebrow">Regulatory Disclosure</span>
+        <h1>Pharmacy &amp; Drug License Details</h1>
+        <p>Public disclosure of Drug License numbers, registered License Name, issuing authority, and licensed premises address. Edit anytime inside <code>js/data/pharmacy.js</code>.</p>
+        <div style="margin-top:1.1rem;" class="no-print">
+          <button type="button" onclick="window.print()" class="btn btn-secondary btn-sm">Print License Sheet</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Drug License Numbers -->
+    <section class="section" id="drug-license">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-header-copy">
+            <span class="eyebrow">01 · Drug License Number</span>
+            <h2>Active Drug License Records</h2>
+            <p class="small">Retail (Form 20 / Form 21) and Wholesale (Form 20B) placeholder license numbers — replace <code>[EDIT]</code> markers with verified records.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap" data-reveal="up">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>License Form / Type</th>
+                <th>Drug License Number</th>
+                <th>Valid Upto</th>
+                <th class="col-right">Status</th>
+              </tr>
+            </thead>
+            <tbody id="drugLicenseTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- License Name & Registered Address -->
+    <section class="section section-surface">
+      <div class="container grid-2" data-stagger>
+        <article class="card card-hover spotlight-card" id="license-name">
+          <span class="eyebrow">02 · License Name</span>
+          <h2 style="font-size:1.45rem;" id="licenseNameValue">Loading…</h2>
+          <div class="doctor-meta">
+            <div class="meta-row">
+              <span class="meta-label">Firm Type</span>
+              <span class="meta-value" id="licenseTypeValue">—</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Issuing Authority</span>
+              <span class="meta-value" id="licenseAuthorityValue">—</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">GSTIN (Sample)</span>
+              <span class="meta-value tabular" id="licenseGstValue">—</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-hover spotlight-card" id="address">
+          <span class="eyebrow">03 · Address</span>
+          <h2 style="font-size:1.45rem;">Registered Licensed Premises</h2>
+          <p class="small" id="licenseAddressValue" style="margin-bottom:1rem;">Loading…</p>
+          <div class="doctor-meta">
+            <div class="meta-row">
+              <span class="meta-label">Operating Hours</span>
+              <span class="meta-value" id="licenseHoursValue">—</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Quick Access</span>
+              <span class="meta-value"><a href="contact.html">Contact &amp; Directions →</a></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config/hospital.js" defer></script>
+  <script src="js/data/doctors.js" defer></script>
+  <script src="js/data/rates.js" defer></script>
+  <script src="js/data/pharmacy.js" defer></script>
+  <script src="js/utils/helpers.js" defer></script>
+  <script src="js/utils/animations.js" defer></script>
+  <script src="js/components/command-palette.js" defer></script>
+  <script src="js/components/creative.js" defer></script>
+  <script src="js/components/layout.js" defer></script>
+  <script src="js/pages/pharmacy.js" defer></script>
+</body>
+</html>

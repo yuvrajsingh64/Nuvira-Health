@@ -66,13 +66,14 @@ window.HOSPITAL_CONFIG = {
   heroDescription:
     "Explore verified-format clinician profiles, published service and procedure rates, interactive stay estimation, campus wing architecture, itemised billing samples, and statutory disclosures — all in one modern portal.",
 
-  /* Navigation Links (shared across all pages) */
+  /* Navigation Links (fallback & global Ctrl+K quick search) */
   navItems: [
     { label: "Home", href: "index.html", id: "home" },
     { label: "Doctors", href: "doctors.html", id: "doctors" },
-    { label: "Rates & Tariffs", href: "rates.html", id: "rates" },
-    { label: "Facilities", href: "facilities.html", id: "facilities" },
-    { label: "Compliance", href: "compliance.html", id: "compliance" },
+    { label: "License", href: "license.html", id: "license" },
+    { label: "Pharmacist", href: "pharmacist.html", id: "pharmacist" },
+    { label: "Stock Update", href: "stock.html", id: "stock" },
+    { label: "Website QR", href: "qr.html", id: "qr" },
     { label: "Contact", href: "contact.html", id: "contact" }
   ],
 

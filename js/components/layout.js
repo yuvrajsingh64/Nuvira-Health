@@ -74,6 +74,35 @@ window.MedLayout = {
         if (window.MedCommand) window.MedCommand.open();
       });
     }
+
+    /* Desktop License dropdown click toggle */
+    const licenseDd = document.getElementById("licenseDropdown");
+    const licenseBtn = document.getElementById("licenseDropdownBtn");
+    if (licenseDd && licenseBtn && !licenseBtn.dataset.bound) {
+      licenseBtn.dataset.bound = "1";
+      licenseBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = licenseDd.classList.toggle("open");
+        licenseBtn.setAttribute("aria-expanded", String(isOpen));
+      });
+      document.addEventListener("click", (e) => {
+        if (!licenseDd.contains(e.target)) {
+          licenseDd.classList.remove("open");
+          licenseBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+
+    /* Mobile License collapsible submenu */
+    const mobileGroup = document.getElementById("mobileLicenseGroup");
+    const mobileToggle = document.getElementById("mobileLicenseToggle");
+    if (mobileGroup && mobileToggle && !mobileToggle.dataset.bound) {
+      mobileToggle.dataset.bound = "1";
+      mobileToggle.addEventListener("click", () => {
+        const isOpen = mobileGroup.classList.toggle("open");
+        mobileToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+    }
   },
 
   renderFallback(topRoot, footerRoot, activePageId) {
