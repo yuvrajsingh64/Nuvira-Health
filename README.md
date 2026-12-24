@@ -38,7 +38,9 @@ Ye structure **factual transparency & ethical communication** principles (Mahara
 | Scroll reveals, marquee, floating badges, hover glow & motion toggle | `css/animations.css` & `js/utils/animations.js` |
 | Hospital entrance photo | `assets/hero-hospital.jpg` (same filename se replace karein) |
 | Website tab icon | `assets/favicon.svg` |
-| Header / Footer layout | `js/components/layout.js` |
+| Header, logo, menu links, emergency strip & buttons (plain HTML) | `components/header.html` |
+| Footer links, address, contacts, disclaimer & copyright (plain HTML) | `components/footer.html` |
+| Header / Footer auto-loader script | `js/components/layout.js` |
 
 ---
 
