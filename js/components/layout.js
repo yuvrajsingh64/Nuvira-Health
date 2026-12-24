@@ -15,7 +15,7 @@ window.MedLayout = {
     const footerRoot = document.getElementById("site-footer");
 
     const loadHtml = async (path) => {
-      const res = await fetch(path, { cache: "no-cache" });
+      const res = await fetch(`${path}?v=20261224`, { cache: "no-store" });
       if (!res.ok) throw new Error(`Failed to load ${path}`);
       return await res.text();
     };
