@@ -1,14 +1,14 @@
 /* =====================================================================
    js/config/hospital.js
    ---------------------------------------------------------------------
-   MASTER HOSPITAL PROFILE & SETTINGS (100% FICTIONAL / IMAGINARY DEMO)
+   MASTER HOSPITAL PROFILE & SETTINGS
    Edit this single file to update your hospital's name, address,
    contact numbers, emergency helpline, timings, registration numbers,
-   and grievance officer across ALL pages automatically.
+   and grievance officer across all pages automatically.
 
-   NOTE: "Nuvira Health Institute" is a completely imaginary template
-   brand. Replace all sample values marked [EDIT] with your real
-   verified hospital details before publishing live.
+   NOTE: "Nuvira Health Institute" is an imaginary placeholder brand.
+   Replace all sample values with your verified institutional details
+   before publishing live.
    ===================================================================== */
 
 window.HOSPITAL_CONFIG = {
