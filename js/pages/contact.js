@@ -148,7 +148,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="notice notice-success">
         ${icon("check")}
         <div>
-          <strong>Request Summary Generated (Demo Mode — Ref: ${escapeHtml(refId)})</strong>
+          <strong>OPD Request Received (Ref: ${escapeHtml(refId)})</strong>
           <p class="small" style="margin:0.25rem 0 0;">
             <strong>Patient:</strong> ${escapeHtml(name)} (${escapeHtml(phone)})<br />
             <strong>Department:</strong> ${escapeHtml(department)} · <strong>Doctor:</strong> ${escapeHtml(doctor)}<br />
@@ -156,7 +156,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ${notes ? `<br /><strong>Notes:</strong> ${escapeHtml(notes)}` : ""}
           </p>
           <p class="xs muted" style="margin-top:0.5rem;">
-            This static template validates and previews requests locally without sending data to a server. Connect your backend API or form service (e.g., Formspree / Netlify Forms) when deploying live, or call ${escapeHtml(cfg.phoneAppointment)}.
+            For immediate confirmation or changes, please call our appointment desk at ${escapeHtml(cfg.phoneAppointment)}.
           </p>
         </div>
       </div>

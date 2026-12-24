@@ -13,43 +13,43 @@ window.COMPLIANCE_DATA = {
     {
       category: "Clinical Establishment Registration",
       authority: "District / Municipal Health Authority (Sample)",
-      referenceNo: "CE/DEMO/2026/0000 [EDIT]",
-      validity: "Valid up to 31 Dec 2028 [EDIT]",
+      referenceNo: "CE/DEMO/2026/0000",
+      validity: "Valid up to 31 Dec 2028",
       status: "Active"
     },
     {
       category: "Bio-Medical Waste Authorisation",
       authority: "State Pollution Control Board (Sample)",
-      referenceNo: "BMW/DEMO/0000 [EDIT]",
-      validity: "Valid up to 31 Mar 2029 [EDIT]",
+      referenceNo: "BMW/DEMO/0000",
+      validity: "Valid up to 31 Mar 2029",
       status: "Active"
     },
     {
       category: "Fire Safety NOC",
       authority: "Municipal Fire & Emergency Services (Sample)",
-      referenceNo: "FIRE/DEMO/2026/000 [EDIT]",
-      validity: "Valid up to 30 Jun 2027 [EDIT]",
+      referenceNo: "FIRE/DEMO/2026/000",
+      validity: "Valid up to 30 Jun 2027",
       status: "Active"
     },
     {
       category: "AERB Diagnostic X-Ray / CT Registration",
       authority: "Atomic Energy Regulatory Board (AERB)",
-      referenceNo: "AERB/DEMO/DX/0000 [EDIT]",
-      validity: "Valid up to 31 Dec 2029 [EDIT]",
+      referenceNo: "AERB/DEMO/DX/0000",
+      validity: "Valid up to 31 Dec 2029",
       status: "Active"
     },
     {
       category: "PCPNDT Registration (Ultrasound)",
       authority: "Appropriate Authority, Civic Body (Sample)",
-      referenceNo: "PCPNDT/DEMO/0000 [EDIT]",
-      validity: "Valid up to 31 Dec 2028 [EDIT]",
+      referenceNo: "PCPNDT/DEMO/0000",
+      validity: "Valid up to 31 Dec 2028",
       status: "Active"
     },
     {
       category: "Hospital Pharmacy Retail Drug Licence",
       authority: "Food & Drug Administration (Sample)",
-      referenceNo: "FDA/DEMO/20B/0000 [EDIT]",
-      validity: "Valid up to 31 Dec 2030 [EDIT]",
+      referenceNo: "FDA/DEMO/20B/0000",
+      validity: "Valid up to 31 Dec 2030",
       status: "Active"
     }
   ],
@@ -112,8 +112,8 @@ window.COMPLIANCE_DATA = {
       a: "No. In alignment with ethical public communication guidelines issued by the National Medical Commission (NMC), all information published on this website is strictly factual and educational. Medical outcomes depend on individual clinical conditions."
     },
     {
-      q: "How do I update my own hospital's data in this website?",
-      a: "All editable content is separated inside js/config/hospital.js (name, address, phone, registration no.) and js/data/*.js (doctors, rates, facilities, compliance). Open any file in a plain text editor like Notepad or VS Code, edit the text, and save — no coding tools required."
+      q: "How can I reach the hospital billing or grievance desk?",
+      a: "You may visit the Hospital Administrator & Grievance Officer desk during office hours, call the dedicated helpline listed on this page, or email the official grievance address."
     }
   ]
 };

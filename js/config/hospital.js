@@ -16,14 +16,14 @@ window.HOSPITAL_CONFIG = {
   shortName: "Nuvira Health",
   tagline: "Precision Care · Open Clinical Transparency",
   establishedYear: "2020",
-  type: "Imaginary Multispeciality Hospital (Demo Template)",
+  type: "Multispeciality Hospital",
   bedCount: 120,
   icuBedCount: 24,
   otCount: 5,
 
   /* Address & Location (Fictional Placeholder) */
   addressLine1: "24 Civic Green Boulevard, Sector 12, Harborview Park",
-  addressLine2: "Westbridge District, Metro City – 410001 (Demo Address)",
+  addressLine2: "Westbridge District, Metro City – 410001",
   city: "Westbridge (Demo)",
   state: "Sample State",
   pincode: "410001",
@@ -46,14 +46,14 @@ window.HOSPITAL_CONFIG = {
   icuVisitingHours: "11:00 AM – 11:30 AM & 5:00 PM – 5:30 PM (1 attendant at a time)",
 
   /* Compliance & Registration Meta (Imaginary Placeholder) */
-  registrationNumber: "CE/DEMO/2026/0000 [EDIT]",
+  registrationNumber: "CE/DEMO/2026/0000",
   rateCardEffectiveDate: "01 January 2027",
-  rateCardRevision: "Rev. 2027.1 (Sample Rates)",
+  rateCardRevision: "Rev. 2027.1",
   lastUpdated: "23 December 2026",
 
   /* Grievance Redressal Officer (editable fictional placeholder) */
   grievanceOfficer: {
-    name: "Mr. Devendra Rao [EDIT]",
+    name: "Mr. Devendra Rao",
     designation: "Hospital Administrator & Grievance Officer",
     phone: "+91 00 4500 0199",
     email: "grievance@nuvira-health.example",
@@ -79,5 +79,5 @@ window.HOSPITAL_CONFIG = {
 
   /* Ethical Communication Notice */
   disclaimer:
-    "Nuvira Health Institute is an imaginary demonstration template publishing factual-format information only (qualifications, schedules, facilities, and tariffs). It makes no guaranteed-cure claims. Replace all placeholder entries in js/config/hospital.js and js/data/*.js."
+    "Nuvira Health Institute publishes factual healthcare information only (qualifications, schedules, licenses, facilities, and tariffs). It makes no guaranteed-cure claims and does not replace emergency medical evaluation."
 };

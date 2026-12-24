@@ -4,7 +4,7 @@
    MASTER LICENSE, PHARMACIST, STOCK UPDATE & QR CODE DATA
    Edit any Drug License Number, License Name, Address, Pharmacist
    profile, medicine stock status, or QR URL right in this single file!
-   NOTE: Replace placeholder [EDIT] values with your actual records.
+   NOTE: Replace placeholder values with your actual records.
    ===================================================================== */
 
 window.PHARMACY_DATA = {
@@ -12,43 +12,43 @@ window.PHARMACY_DATA = {
 
   /* ---------- License Details (used in Navbar Dropdown & license.html) ---------- */
   license: {
-    licenseName: "Nuvira Health Care Pharmacy & Medical Store [EDIT]",
-    firmType: "In-House Retail & Wholesale Hospital Pharmacy (Sample)",
+    licenseName: "Nuvira Health Care Pharmacy & Medical Store",
+    firmType: "In-House Retail & Wholesale Hospital Pharmacy",
     drugLicenseNumbers: [
       {
         form: "Form 20 (Retail Drug License)",
-        number: "DL/DEMO/20/2026/00412 [EDIT]",
+        number: "DL/DEMO/20/2026/00412",
         validUpto: "31 December 2030",
         status: "Active"
       },
       {
         form: "Form 21 (Schedule C & C1 Retail)",
-        number: "DL/DEMO/21/2026/00413 [EDIT]",
+        number: "DL/DEMO/21/2026/00413",
         validUpto: "31 December 2030",
         status: "Active"
       },
       {
         form: "Form 20B (Wholesale — Inpatient Supply)",
-        number: "DL/DEMO/20B/2026/00890 [EDIT]",
+        number: "DL/DEMO/20B/2026/00890",
         validUpto: "31 December 2030",
         status: "Active"
       }
     ],
-    issuingAuthority: "Food & Drug Administration (FDA) — Licensing Authority [EDIT]",
+    issuingAuthority: "Food & Drug Administration (FDA) — Licensing Authority",
     addressLine1: "Ground Floor, Wing A, 24 Civic Green Boulevard, Sector 12",
-    addressLine2: "Harborview Park, Westbridge District, Metro City – 410001 (Demo Address)",
-    gstNumber: "00DEMON0000A1Z5 [EDIT]",
+    addressLine2: "Harborview Park, Westbridge District, Metro City – 410001",
+    gstNumber: "00DEMON0000A1Z5",
     displayHours: "Open 24 Hours × 7 Days"
   },
 
   /* ---------- Registered Pharmacists (pharmacist.html) ---------- */
   pharmacists: [
     {
-      name: "Mr. Rohan Deshpande [EDIT]",
+      name: "Mr. Rohan Deshpande",
       initials: "RD",
       role: "Chief Registered Pharmacist",
       qualification: "B.Pharm, M.Pharm (Pharmaceutics)",
-      regNumber: "PCI/DEMO/2018/10452 [EDIT]",
+      regNumber: "PCI/DEMO/2018/10452",
       experienceYears: 9,
       shift: "Morning & General Shift (8:00 AM – 4:00 PM)",
       languages: ["English", "Hindi"],
@@ -56,11 +56,11 @@ window.PHARMACY_DATA = {
         "Supervises prescription verification, Schedule H/H1 record compliance, cold-chain storage monitoring (2°C–8°C), and patient medication counselling regarding dosage and safe storage."
     },
     {
-      name: "Ms. Neha Sharma [EDIT]",
+      name: "Ms. Neha Sharma",
       initials: "NS",
       role: "Senior Clinical Pharmacist",
       qualification: "B.Pharm (Registered Pharmacist)",
-      regNumber: "PCI/DEMO/2020/20891 [EDIT]",
+      regNumber: "PCI/DEMO/2020/20891",
       experienceYears: 6,
       shift: "Evening Shift (2:00 PM – 10:00 PM)",
       languages: ["English", "Hindi"],
@@ -68,11 +68,11 @@ window.PHARMACY_DATA = {
         "Handles outpatient dispensing, generic equivalent guidance as advised by doctors, daily stock reconciliation, near-expiry medicine alerts (FEFO), and GST-itemised billing."
     },
     {
-      name: "Mr. Aditya Verma [EDIT]",
+      name: "Mr. Aditya Verma",
       initials: "AV",
       role: "Night Duty Pharmacist",
       qualification: "D.Pharm (Registered Pharmacist)",
-      regNumber: "PCI/DEMO/2021/33104 [EDIT]",
+      regNumber: "PCI/DEMO/2021/33104",
       experienceYears: 5,
       shift: "Night Shift (10:00 PM – 8:00 AM)",
       languages: ["English", "Hindi"],
