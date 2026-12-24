@@ -15,7 +15,7 @@ window.MedLayout = {
     const footerRoot = document.getElementById("site-footer");
 
     const loadHtml = async (path) => {
-      const res = await fetch(`${path}?v=20261224`, { cache: "no-store" });
+      const res = await fetch(`${path}?v=20261224b`, { cache: "no-store" });
       if (!res.ok) throw new Error(`Failed to load ${path}`);
       return await res.text();
     };
@@ -75,22 +75,13 @@ window.MedLayout = {
       });
     }
 
-    /* Desktop License dropdown click toggle */
+    /* Desktop License dropdown opens on hover/focus; clicking "License" navigates directly to license.html */
     const licenseDd = document.getElementById("licenseDropdown");
     const licenseBtn = document.getElementById("licenseDropdownBtn");
     if (licenseDd && licenseBtn && !licenseBtn.dataset.bound) {
       licenseBtn.dataset.bound = "1";
-      licenseBtn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        const isOpen = licenseDd.classList.toggle("open");
-        licenseBtn.setAttribute("aria-expanded", String(isOpen));
-      });
-      document.addEventListener("click", (e) => {
-        if (!licenseDd.contains(e.target)) {
-          licenseDd.classList.remove("open");
-          licenseBtn.setAttribute("aria-expanded", "false");
-        }
-      });
+      licenseDd.addEventListener("mouseenter", () => licenseBtn.setAttribute("aria-expanded", "true"));
+      licenseDd.addEventListener("mouseleave", () => licenseBtn.setAttribute("aria-expanded", "false"));
     }
 
     /* Mobile License collapsible submenu */
@@ -132,10 +123,10 @@ window.MedLayout = {
               <a href="index.html" class="nav-link" data-page="home">Home</a>
               <a href="doctors.html" class="nav-link" data-page="doctors">Doctors</a>
               <div class="nav-dropdown" id="licenseDropdown">
-                <button type="button" class="nav-link nav-dropdown-trigger" data-page="license" id="licenseDropdownBtn" aria-expanded="false" aria-haspopup="true">
+                <a href="license.html" class="nav-link nav-dropdown-trigger" data-page="license" id="licenseDropdownBtn" aria-haspopup="true">
                   <span>License</span>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-                </button>
+                </a>
                 <div class="nav-dropdown-menu" role="menu">
                   <a href="license.html#drug-license" class="dropdown-item" role="menuitem"><strong>Drug License Number</strong><span class="tabular">DL/DEMO/20/2026/00412 · Form 20/21/20B</span></a>
                   <a href="license.html#license-name" class="dropdown-item" role="menuitem"><strong>License Name</strong><span>Nuvira Health Care Pharmacy &amp; Medical Store</span></a>
@@ -170,7 +161,10 @@ window.MedLayout = {
               <a href="index.html" class="nav-link" data-page="home">Home</a>
               <a href="doctors.html" class="nav-link" data-page="doctors">Doctors</a>
               <div class="mobile-submenu-group" id="mobileLicenseGroup">
-                <button type="button" class="nav-link mobile-submenu-trigger" id="mobileLicenseToggle" data-page="license" aria-expanded="false"><span>License</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+                <div class="mobile-submenu-row">
+                  <a href="license.html" class="nav-link" data-page="license" style="flex:1;">License</a>
+                  <button type="button" class="mobile-submenu-arrow" id="mobileLicenseToggle" aria-expanded="false" aria-label="Toggle License submenu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+                </div>
                 <div class="mobile-submenu-list">
                   <a href="license.html#drug-license">Drug License Number</a>
                   <a href="license.html#license-name">License Name</a>
