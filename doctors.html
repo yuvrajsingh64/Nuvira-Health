@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctors Directory & Consultation Fees — Nuvira Health Institute</title>
+  <meta name="description" content="Factual directory of hospital doctors with qualifications, medical council registration numbers, specialities, OPD timings, and consultation fees." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/creative.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body>
+  <div id="site-top"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Doctors Directory</span></div>
+        <span class="eyebrow">Factual Clinician Listing</span>
+        <h1>Doctors Directory & Consultation Fees</h1>
+        <p>Browse our medical team by speciality or name. Each listing displays academic qualifications, council registration numbers, OPD schedules, spoken languages, and published new/follow-up consultation charges.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="doctorSearch" class="input" placeholder="Search by name, qualification, speciality, or language…" aria-label="Search doctors" />
+          </div>
+          <select id="specialityFilter" class="select select-compact" aria-label="Filter by speciality">
+            <option value="">All Specialities</option>
+          </select>
+          <button type="button" id="doctorResetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <p id="doctorCount" class="small muted" style="margin-bottom:1.1rem;" aria-live="polite"></p>
+
+        <div class="grid-3" id="doctorsGrid"></div>
+
+        <div class="notice notice-info" style="margin-top:2rem;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <div>
+            <strong>OPD Schedule Note</strong>
+            <span class="small">Doctor availability may change during emergency surgical or inpatient duties. Please confirm same-day availability with the Reception Desk before visiting. To edit doctors, open <code>js/data/doctors.js</code>.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config/hospital.js" defer></script>
+  <script src="js/data/doctors.js" defer></script>
+  <script src="js/data/rates.js" defer></script>
+  <script src="js/utils/helpers.js" defer></script>
+  <script src="js/utils/animations.js" defer></script>
+  <script src="js/components/command-palette.js" defer></script>
+  <script src="js/components/creative.js" defer></script>
+  <script src="js/components/layout.js" defer></script>
+  <script src="js/components/modal.js" defer></script>
+  <script src="js/pages/doctors.js" defer></script>
+</body>
+</html>

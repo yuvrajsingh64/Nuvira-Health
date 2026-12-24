@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compliance, Patient Rights & Itemised Billing — Nuvira Health Institute</title>
+  <meta name="description" content="Statutory hospital registrations, Patient Rights Charter, sample itemised billing structure, grievance redressal officer details, and ethical communication policy." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/creative.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body>
+  <div id="site-top"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Compliance & Patient Rights</span></div>
+        <span class="eyebrow">Transparency & Governance</span>
+        <h1>Statutory Disclosures & Patient Rights</h1>
+        <p>Public disclosure of hospital registrations, patient rights and responsibilities, itemised billing format, grievance redressal officer, and factual communication standards.</p>
+      </div>
+    </section>
+
+    <!-- Statutory Registrations -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <h2>Registrations & Statutory Licences</h2>
+            <p class="small">Update all placeholder reference numbers marked <code>[EDIT]</code> inside <code>js/data/compliance.js</code> with verified certificate numbers.</p>
+          </div>
+          <button type="button" onclick="window.print()" class="btn btn-secondary btn-sm no-print">Print Disclosures</button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Licence / Registration</th>
+                <th>Issuing Authority</th>
+                <th>Reference No.</th>
+                <th>Validity</th>
+                <th class="col-right">Status</th>
+              </tr>
+            </thead>
+            <tbody id="licensesTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Rights Charter -->
+    <section class="section section-surface" id="rights">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <h2>Patient Rights Charter</h2>
+            <p>Core rights upheld for every outpatient, emergency, and inpatient visitor.</p>
+          </div>
+        </div>
+        <div class="grid-2" id="patientRightsGrid" data-stagger></div>
+      </div>
+    </section>
+
+    <!-- Itemised Billing Sample & Grievance Officer -->
+    <section class="section" id="billing">
+      <div class="container layout-sidebar">
+        <div>
+          <span class="eyebrow">Billing Transparency</span>
+          <h2>Sample Itemised Bill Format</h2>
+          <p class="small muted">Every discharge summary is accompanied by a category-wise itemised bill showing unit rates, quantities, and medicine batch/MRP details. Below is an illustrative example.</p>
+
+          <div class="table-wrap" style="margin-top:1rem;">
+            <table class="data-table" style="min-width:520px;">
+              <thead>
+                <tr>
+                  <th>Billing Head</th>
+                  <th>Description</th>
+                  <th>Qty / Basis</th>
+                  <th class="col-right">Amount (INR)</th>
+                </tr>
+              </thead>
+              <tbody id="sampleBillBody"></tbody>
+              <tfoot>
+                <tr style="background:var(--color-surface-muted);font-weight:700;">
+                  <td colspan="3" style="padding:0.95rem 1.05rem;">Illustrative Total (Sample Only)</td>
+                  <td class="col-right rate-price" style="padding:0.95rem 1.05rem;" id="sampleBillTotal">₹0</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+        <aside class="card" id="grievance">
+          <span class="eyebrow">Redressal Desk</span>
+          <h3>Grievance Redressal Officer</h3>
+          <p class="small muted" style="margin-bottom:1rem;">For billing queries, feedback, medical record requests, or service concerns, contact:</p>
+          <div id="grievanceCard"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section section-surface">
+      <div class="container" style="max-width:860px;">
+        <div class="section-header" style="margin-bottom:1.35rem;">
+          <div class="section-header-copy">
+            <h2>Frequently Asked Questions</h2>
+          </div>
+        </div>
+        <div class="accordion" id="complianceFaq"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config/hospital.js" defer></script>
+  <script src="js/data/doctors.js" defer></script>
+  <script src="js/data/rates.js" defer></script>
+  <script src="js/data/compliance.js" defer></script>
+  <script src="js/utils/helpers.js" defer></script>
+  <script src="js/utils/animations.js" defer></script>
+  <script src="js/components/command-palette.js" defer></script>
+  <script src="js/components/creative.js" defer></script>
+  <script src="js/components/layout.js" defer></script>
+  <script src="js/pages/compliance.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact, Emergency Helpline & OPD Request — Nuvira Health Institute</title>
+  <meta name="description" content="Hospital address, 24x7 emergency and ambulance helpline numbers, visiting hours, and OPD appointment request form." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/creative.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body>
+  <div id="site-top"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact & OPD Request</span></div>
+        <span class="eyebrow">Reach Us</span>
+        <h1>Contact, Emergency & OPD Request</h1>
+        <p>For medical emergencies, call our 24×7 helpline or arrive directly at the Emergency Entrance. Use the form below for routine outpatient slot requests.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container layout-sidebar">
+        <!-- Appointment Request Form -->
+        <div class="card" id="appointment">
+          <h2 style="font-size:1.45rem;margin-bottom:0.35rem;">OPD Appointment Request</h2>
+          <p class="small muted" style="margin-bottom:1.25rem;">This form validates and creates a request reference locally (demo mode). Do not use this form for emergency symptoms.</p>
+
+          <div id="appointmentSuccess" hidden style="margin-bottom:1.15rem;"></div>
+
+          <form id="appointmentForm" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="patientName">Patient Full Name *</label>
+                <input type="text" id="patientName" class="input" placeholder="e.g. Aarav Kulkarni" required />
+                <span class="form-error" id="errName"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="patientPhone">Mobile Number *</label>
+                <input type="tel" id="patientPhone" class="input" placeholder="+91 98XXXXXXXX" required />
+                <span class="form-error" id="errPhone"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="apptDepartment">Department *</label>
+                <select id="apptDepartment" class="select" required>
+                  <option value="">Select department</option>
+                </select>
+                <span class="form-error" id="errDept"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="apptDoctor">Preferred Doctor (Optional)</label>
+                <select id="apptDoctor" class="select">
+                  <option value="">Any available doctor in department</option>
+                </select>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="apptDate">Preferred Date *</label>
+                <input type="date" id="apptDate" class="input" required />
+                <span class="form-error" id="errDate"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="apptSlot">Preferred Time Slot</label>
+                <select id="apptSlot" class="select">
+                  <option value="Morning (9:30 AM – 1:00 PM)">Morning (9:30 AM – 1:00 PM)</option>
+                  <option value="Afternoon (2:00 PM – 4:30 PM)">Afternoon (2:00 PM – 4:30 PM)</option>
+                  <option value="Evening (5:00 PM – 7:30 PM)">Evening (5:00 PM – 7:30 PM)</option>
+                </select>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-field full">
+                <label class="form-label" for="patientNotes">Reason for Visit / Notes (Optional)</label>
+                <textarea id="patientNotes" class="textarea" rows="3" placeholder="Brief note (avoid sharing sensitive confidential records online)"></textarea>
+              </div>
+            </div>
+
+            <div style="margin-top:1rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;">
+              <span class="xs muted">Fields marked * are required. No online payment required.</span>
+              <button type="submit" class="btn btn-primary btn-lg">Generate Request</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Contact Details Sidebar -->
+        <aside class="card">
+          <h3 style="margin-bottom:1rem;">Hospital Contact Details</h3>
+          <div id="contactDetailsCard"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config/hospital.js" defer></script>
+  <script src="js/data/doctors.js" defer></script>
+  <script src="js/data/rates.js" defer></script>
+  <script src="js/utils/helpers.js" defer></script>
+  <script src="js/utils/animations.js" defer></script>
+  <script src="js/components/command-palette.js" defer></script>
+  <script src="js/components/creative.js" defer></script>
+  <script src="js/components/layout.js" defer></script>
+  <script src="js/pages/contact.js" defer></script>
+</body>
+</html>

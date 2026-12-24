@@ -1,0 +1,13 @@
+# Dependencies / Logs / OS
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Vercel local link metadata
+.vercel/
+
+# Editor settings
+.vscode/
+.idea/

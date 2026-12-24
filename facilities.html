@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Specialities, Facilities & Bed Capacity — Nuvira Health Institute</title>
+  <meta name="description" content="Overview of available clinical departments, inpatient bed capacity, diagnostic lab, imaging, 24x7 emergency, pharmacy, and TPA insurance partners." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/creative.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body>
+  <div id="site-top"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Facilities & Specialities</span></div>
+        <span class="eyebrow">Hospital Infrastructure</span>
+        <h1>Specialities, Facilities & Bed Capacity</h1>
+        <p>Factual summary of clinical departments, licensed bed distribution, diagnostic and emergency support services, and empanelled insurance/TPA desks.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-4" id="capacitySummary" data-stagger style="margin-bottom:2.5rem;"></div>
+
+        <div class="section-header">
+          <div class="section-header-copy">
+            <h2>Clinical Departments</h2>
+            <p>Edit department listings anytime inside <code>js/data/facilities.js</code>.</p>
+          </div>
+        </div>
+        <div class="grid-3" id="departmentsGrid" data-stagger></div>
+      </div>
+    </section>
+
+    <section class="section section-surface">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <h2>Inpatient Bed Distribution</h2>
+            <p>Room tariffs for every bed category are published on the <a href="rates.html">Rates & Tariffs</a> page.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Ward / Room Category</th>
+                <th class="col-right">Beds</th>
+                <th>Included Facilities</th>
+              </tr>
+            </thead>
+            <tbody id="bedBreakdownBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <h2>Core Support & Diagnostic Services</h2>
+          </div>
+        </div>
+        <div class="grid-3" id="coreFacilitiesGrid" data-stagger></div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="tpa">
+      <div class="container">
+        <div class="card">
+          <span class="eyebrow">Cashless Desk</span>
+          <h2>Insurance & TPA Partners (Sample List)</h2>
+          <p class="small" id="tpaNote"></p>
+          <div class="chip-list" id="tpaChips" style="margin-top:1rem;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config/hospital.js" defer></script>
+  <script src="js/data/doctors.js" defer></script>
+  <script src="js/data/rates.js" defer></script>
+  <script src="js/data/facilities.js" defer></script>
+  <script src="js/utils/helpers.js" defer></script>
+  <script src="js/utils/animations.js" defer></script>
+  <script src="js/components/command-palette.js" defer></script>
+  <script src="js/components/creative.js" defer></script>
+  <script src="js/components/layout.js" defer></script>
+  <script src="js/pages/facilities.js" defer></script>
+</body>
+</html>

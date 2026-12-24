@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuvira Health Institute | Clinical Transparency & Published Tariffs</title>
+  <meta name="description" content="Modern imaginary hospital transparency portal featuring published tariffs, interactive stay cost estimator, campus wing explorer, doctors directory, and statutory disclosures." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/creative.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body>
+  <div id="site-top"></div>
+
+  <main id="main-content">
+    <!-- Cinematic Obsidian-Teal Hero with Live Bio-Pulse Wave Canvas -->
+    <section class="hero-cinema">
+      <canvas id="heroPulseCanvas" class="hero-canvas-bg" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="live-status-pill hero-anim hero-anim-1" data-live-opd-status>
+            <span class="status-dot-live" aria-hidden="true"></span> Emergency 24×7 Open
+          </div>
+
+          <h1 class="hero-anim hero-anim-2">
+            Healthcare built on <span class="hero-cinema-gradient">open tariffs</span> & calm clinical clarity.
+          </h1>
+
+          <p class="hero-subtitle hero-anim hero-anim-3" id="heroDesc">
+            Explore verified-format clinician profiles, published service and procedure rates, interactive stay estimation, campus wing architecture, itemised billing samples, and statutory disclosures.
+          </p>
+
+          <div class="hero-actions hero-anim hero-anim-4">
+            <a href="#estimator" class="btn btn-primary btn-lg btn-sheen">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19h16M4 15h10M4 11h16M4 7h6"/></svg>
+              <span>Estimate Visit Cost</span>
+            </a>
+            <a href="rates.html" class="btn btn-secondary btn-lg">
+              <span>Full Rate Card</span>
+            </a>
+            <a href="tel:+910045000911" id="heroEmergencyLink" class="btn btn-emergency btn-lg">
+              <span>Emergency: 24×7</span>
+            </a>
+          </div>
+
+          <div class="hero-trust-row hero-anim hero-anim-5">
+            <div class="trust-item">
+              <strong id="heroBeds" class="tabular" data-count-to="120" data-count-suffix="+">120+</strong>
+              <span>Licensed inpatient beds</span>
+            </div>
+            <div class="trust-item">
+              <strong id="heroIcu" class="tabular" data-count-to="24">24</strong>
+              <span>ICU & critical care beds</span>
+            </div>
+            <div class="trust-item">
+              <strong id="heroDocs" class="tabular" data-count-to="9">9</strong>
+              <span>Listed specialists</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrap hero-media-anim">
+          <div class="hero-float-top float-card-a">
+            <span class="status-dot-live" aria-hidden="true"></span>
+            <div>
+              <strong>Rate Card Published</strong>
+              <span id="heroRateBadge">Effective 01 Jan 2027</span>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="assets/hero-hospital.jpg"
+              alt="Modern architectural entrance of Nuvira Health Institute"
+              width="1200"
+              height="825"
+              fetchpriority="high"
+            />
+            <div class="hero-media-caption float-card-b">
+              <div>
+                <strong>Statutory Disclosure Active</strong>
+                <span id="heroReg" class="tabular">Reg. No.: CE/DEMO/2026/0000</span>
+              </div>
+              <a href="compliance.html" class="badge badge-teal">Verify →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating Glass Command Dock -->
+    <div class="container command-dock">
+      <div class="dock-shell" data-stagger>
+        <a href="rates.html" class="dock-item spotlight-card">
+          <span class="icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+          </span>
+          <div>
+            <strong>Rate Card</strong>
+            <span>31 published tariffs</span>
+          </div>
+        </a>
+        <a href="doctors.html" class="dock-item spotlight-card">
+          <span class="icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 20v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <div>
+            <strong>Doctors</strong>
+            <span>Fees, schedules & reg. no.</span>
+          </div>
+        </a>
+        <a href="#wings" class="dock-item spotlight-card">
+          <span class="icon-box icon-box-teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20"/></svg>
+          </span>
+          <div>
+            <strong>Campus Explorer</strong>
+            <span>Tour all 4 hospital levels</span>
+          </div>
+        </a>
+        <a href="compliance.html" class="dock-item spotlight-card">
+          <span class="icon-box icon-box-emergency">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 8.2 7.5 9 4.3-.8 7.5-4.5 7.5-9V6L12 3z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <div>
+            <strong>Compliance & Bills</strong>
+            <span>Licences & sample invoice</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Animated Capabilities Marquee -->
+    <div class="marquee-band" style="margin-top:2.75rem;" aria-label="Hospital transparency and care highlights">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-dot"></span> Imaginary Demo Brand · Nuvira Health</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> 24×7 Emergency & Trauma</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Published Tariff Schedule</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Itemised Billing Format</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Live Ctrl+K Quick Search</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Midnight Dark Mode Ready</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Factual Clinician Directory</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> BLS & ACLS Ambulance</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="marquee-item"><span class="marquee-dot"></span> Imaginary Demo Brand · Nuvira Health</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> 24×7 Emergency & Trauma</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Published Tariff Schedule</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Itemised Billing Format</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Live Ctrl+K Quick Search</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Midnight Dark Mode Ready</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Factual Clinician Directory</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> BLS & ACLS Ambulance</span>
+      </div>
+    </div>
+
+    <!-- Animated Compliance Readiness Gauges -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-header-copy">
+            <span class="eyebrow">Transparency Telemetry</span>
+            <h2>Open Disclosure Index</h2>
+            <p>Visual snapshot of published operational and regulatory records ready for patient review.</p>
+          </div>
+          <a href="compliance.html" class="btn btn-secondary btn-sm">Inspect Disclosures →</a>
+        </div>
+
+        <svg width="0" height="0" style="position:absolute;" aria-hidden="true">
+          <defs>
+            <linearGradient id="nuviraGaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#0b4f5c"/>
+              <stop offset="55%" stop-color="#0f766e"/>
+              <stop offset="100%" stop-color="#2dd4bf"/>
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <div class="gauge-grid" data-stagger>
+          <div class="gauge-card spotlight-card tilt-card">
+            <div class="gauge-wrap">
+              <svg class="gauge-svg" viewBox="0 0 108 108"><circle class="gauge-track" cx="54" cy="54" r="44"/><circle class="gauge-fill" cx="54" cy="54" r="44" data-gauge-percent="100"/></svg>
+              <div class="gauge-center tabular">6/6</div>
+            </div>
+            <h4 style="font-size:0.98rem;margin-bottom:0.2rem;">Statutory Licences</h4>
+            <p class="xs muted">Registration, Fire NOC, AERB, BMW, PCPNDT & FDA template rows.</p>
+          </div>
+
+          <div class="gauge-card spotlight-card tilt-card">
+            <div class="gauge-wrap">
+              <svg class="gauge-svg" viewBox="0 0 108 108"><circle class="gauge-track" cx="54" cy="54" r="44"/><circle class="gauge-fill" cx="54" cy="54" r="44" data-gauge-percent="92"/></svg>
+              <div class="gauge-center tabular">31</div>
+            </div>
+            <h4 style="font-size:0.98rem;margin-bottom:0.2rem;">Published Tariffs</h4>
+            <p class="xs muted">OPD, labs, imaging, rooms, surgery packages & ambulance.</p>
+          </div>
+
+          <div class="gauge-card spotlight-card tilt-card">
+            <div class="gauge-wrap">
+              <svg class="gauge-svg" viewBox="0 0 108 108"><circle class="gauge-track" cx="54" cy="54" r="44"/><circle class="gauge-fill" cx="54" cy="54" r="44" data-gauge-percent="100"/></svg>
+              <div class="gauge-center tabular">100%</div>
+            </div>
+            <h4 style="font-size:0.98rem;margin-bottom:0.2rem;">Itemised Billing</h4>
+            <p class="xs muted">Sample category-wise discharge bill with batch/MRP policy.</p>
+          </div>
+
+          <div class="gauge-card spotlight-card tilt-card">
+            <div class="gauge-wrap">
+              <svg class="gauge-svg" viewBox="0 0 108 108"><circle class="gauge-track" cx="54" cy="54" r="44"/><circle class="gauge-fill" cx="54" cy="54" r="44" data-gauge-percent="96"/></svg>
+              <div class="gauge-center tabular">24×7</div>
+            </div>
+            <h4 style="font-size:0.98rem;margin-bottom:0.2rem;">Emergency Ready</h4>
+            <p class="xs muted">10 triage bays, 24 ICU beds & live BLS/ACLS ambulance line.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Dark Architectural Campus Wing Explorer -->
+    <section class="section section-obsidian" id="wings">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-header-copy">
+            <span class="eyebrow">Interactive Architecture</span>
+            <h2>Explore Our Campus Level by Level</h2>
+            <p>Select any floor to inspect clinical zones, readiness metrics, and real-time facility highlights. Edit floor data inside <code>js/data/wings.js</code>.</p>
+          </div>
+        </div>
+
+        <div class="wing-tabs" id="wingTabs" role="tablist" aria-label="Hospital floor levels"></div>
+        <div class="wing-stage" id="wingStage" data-reveal="scale"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Visit & Stay Cost Estimator -->
+    <section class="section" id="estimator">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-header-copy">
+            <span class="eyebrow">Interactive Utility</span>
+            <h2>Instant Inpatient & Lab Cost Estimator</h2>
+            <p>Preview an illustrative estimate using our published sample tariffs before visiting. Adjust room category, stay duration, and common tests.</p>
+          </div>
+          <a href="rates.html" class="btn btn-secondary btn-sm">View All 31 Rates</a>
+        </div>
+
+        <div class="estimator-shell" id="costEstimatorRoot" data-reveal="up">
+          <div class="estimator-panel">
+            <div style="margin-bottom:1.35rem;">
+              <label class="form-label" style="display:block;margin-bottom:0.25rem;">1. Choose Room / Bed Category</label>
+              <div class="estimator-pills" id="estRoomPills"></div>
+            </div>
+
+            <div style="margin-bottom:1.35rem;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <label class="form-label" for="estDaysSlider">2. Estimated Length of Stay</label>
+                <span class="badge badge-teal tabular" id="estDaysLabel">2 days</span>
+              </div>
+              <input type="range" id="estDaysSlider" class="est-range" min="1" max="10" value="2" />
+              <div style="display:flex;justify-content:space-between;font-size:0.7rem;color:var(--color-text-muted);margin-top:0.25rem;">
+                <span>1 day</span><span>5 days</span><span>10 days</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label" style="display:block;margin-bottom:0.55rem;">3. Optional Routine Add-Ons</label>
+              <div style="display:grid;gap:0.55rem;" id="estAddons"></div>
+            </div>
+          </div>
+
+          <div class="estimator-summary">
+            <div>
+              <span class="badge" style="background:rgba(94,234,212,0.16);color:#99f6e4;border:1px solid rgba(94,234,212,0.3);margin-bottom:0.8rem;">
+                Illustrative Sample Estimate
+              </span>
+              <div style="font-size:0.85rem;color:rgba(226,244,247,0.78);">Estimated Subtotal (INR)</div>
+              <div class="estimator-total tabular" id="estTotalAmount">₹8,750</div>
+              <p class="xs" style="color:rgba(209,235,240,0.72);margin-bottom:1.1rem;">
+                Medicines, surgical fees, implants & unforeseen ICU consumables are billed separately as per actual itemised invoice.
+              </p>
+              <div id="estBreakdownLines"></div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.65rem;margin-top:1.35rem;">
+              <a href="contact.html#appointment" class="btn btn-sm" style="background:#fff;color:#052630;font-weight:700;">Request Counselling</a>
+              <a href="compliance.html#billing" class="btn btn-sm" style="background:rgba(255,255,255,0.14);color:#fff;border:1px solid rgba(255,255,255,0.22);">View Sample Bill</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Live Emergency ECG + Tariff Spotlight -->
+    <section class="section section-surface">
+      <div class="container">
+        <div class="bento-grid" data-stagger>
+          <article class="card bento-span-7 bento-dark spotlight-card tilt-card">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem;">
+              <span class="badge" style="background:rgba(45,212,191,0.18);color:#99f6e4;border:1px solid rgba(45,212,191,0.3);">
+                Itemised Billing & Tariff Portal
+              </span>
+              <span class="xs" style="color:rgba(255,255,255,0.72);" id="bentoLastUpdated">Updated Dec 2026</span>
+            </div>
+            <h3 style="font-size:1.55rem;margin-bottom:0.65rem;">Press <kbd style="background:rgba(255,255,255,0.16);padding:0.12rem 0.48rem;border-radius:6px;font-size:0.85em;">Ctrl + K</kbd> to jump anywhere instantly.</h3>
+            <p class="small" style="max-width:56ch;margin-bottom:1.35rem;">
+              Search any doctor by name or speciality, look up lab/imaging tariffs, or jump straight to statutory compliance records from one global spotlight palette.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+              <button type="button" onclick="window.MedCommand && window.MedCommand.open()" class="btn btn-sm" style="background:#fff;color:#052630;font-weight:700;">Open Instant Search</button>
+              <a href="rates.html" class="btn btn-sm" style="background:rgba(255,255,255,0.12);color:#fff;border:1px solid rgba(255,255,255,0.22);">Browse Rate Card</a>
+            </div>
+          </article>
+
+          <article class="card bento-span-5 bento-emergency spotlight-card tilt-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;margin-bottom:0.65rem;">
+              <span class="badge" style="background:rgba(255,255,255,0.18);color:#fff;">
+                <span class="pulse-dot" style="background:#fff;" aria-hidden="true"></span> Live ECG Pulse
+              </span>
+              <canvas id="liveEcgCanvas" width="150" height="42" aria-label="Decorative live heartbeat monitor trace"></canvas>
+            </div>
+            <h3 style="font-size:1.35rem;margin-bottom:0.4rem;">24×7 Emergency & Ambulance</h3>
+            <p class="small" style="margin-bottom:1.15rem;">Immediate triage stabilisation, ICU readiness, and round-the-clock BLS/ACLS ambulance dispatch.</p>
+            <a id="bentoEmergencyCall" href="tel:+910045000911" class="btn btn-sm" style="background:#fff;color:#912018;font-weight:700;">
+              Call 24×7 Emergency
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Published Rates Snapshot -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-header-copy">
+            <span class="eyebrow">Published Tariff Schedule</span>
+            <h2>Standard Service & Room Rates</h2>
+            <p id="homeRatesEffective" class="small muted">Standard charges in INR (₹) displayed publicly for patient transparency.</p>
+          </div>
+          <a href="rates.html" class="btn btn-primary btn-sheen">Search Full Rate Card</a>
+        </div>
+
+        <div class="table-wrap" data-reveal="up">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Service / Facility</th>
+                <th>Category</th>
+                <th class="col-right">Standard Rate (INR)</th>
+              </tr>
+            </thead>
+            <tbody id="homeRatesPreview"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors Preview -->
+    <section class="section section-surface">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-header-copy">
+            <span class="eyebrow">Faculty Directory</span>
+            <h2>Doctors, Qualifications & Fees</h2>
+            <p>All listed physicians include qualification records, placeholder registration numbers, OPD schedules, and consultation charges.</p>
+          </div>
+          <a href="doctors.html" class="btn btn-secondary">View All Doctors →</a>
+        </div>
+
+        <div class="grid-3" id="homeDoctorsPreview" data-stagger></div>
+      </div>
+    </section>
+
+    <!-- Core Facilities Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-header-copy">
+            <span class="eyebrow">Available Infrastructure</span>
+            <h2>Clinical & Support Facilities</h2>
+            <p>Essential diagnostic, emergency, inpatient, and accessibility facilities across campus.</p>
+          </div>
+          <a href="facilities.html" class="btn btn-secondary">Departments & Beds →</a>
+        </div>
+
+        <div class="grid-3" id="homeFacilitiesPreview" data-stagger></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config/hospital.js" defer></script>
+  <script src="js/data/doctors.js" defer></script>
+  <script src="js/data/rates.js" defer></script>
+  <script src="js/data/facilities.js" defer></script>
+  <script src="js/data/wings.js" defer></script>
+  <script src="js/utils/helpers.js" defer></script>
+  <script src="js/utils/animations.js" defer></script>
+  <script src="js/components/command-palette.js" defer></script>
+  <script src="js/components/creative.js" defer></script>
+  <script src="js/components/layout.js" defer></script>
+  <script src="js/pages/home.js" defer></script>
+</body>
+</html>
