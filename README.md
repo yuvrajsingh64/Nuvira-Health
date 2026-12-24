@@ -33,6 +33,7 @@ Ye structure **factual transparency & ethical communication** principles (Mahara
 | Statutory licences, Patient Rights Charter, sample itemised bill, FAQs | `js/data/compliance.js` |
 | Campus floors / wings explorer data & images | `js/data/wings.js` |
 | Dark Mode, cinematic hero, estimator, command palette & 3D tilt | `css/creative.css`, `js/components/creative.js`, `js/components/command-palette.js` |
+| Section background photos & overlay opacity | `css/section-bgs.css` (`assets/bg-*.jpg`) |
 | Brand colors, fonts, spacing, border radius | `css/variables.css` |
 | Scroll reveals, marquee, floating badges, hover glow & motion toggle | `css/animations.css` & `js/utils/animations.js` |
 | Hospital entrance photo | `assets/hero-hospital.jpg` (same filename se replace karein) |
