@@ -15,7 +15,7 @@ window.MedLayout = {
     const footerRoot = document.getElementById("site-footer");
 
     const loadHtml = async (path) => {
-      const res = await fetch(`${path}?v=20261224b`, { cache: "no-store" });
+      const res = await fetch(`${path}?v=20261224d`, { cache: "no-store" });
       if (!res.ok) throw new Error(`Failed to load ${path}`);
       return await res.text();
     };
@@ -139,17 +139,17 @@ window.MedLayout = {
               <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
             </nav>
             <div class="header-actions">
+              <button type="button" class="header-icon-btn" data-theme-toggle aria-label="Toggle color theme"></button>
               <button type="button" class="header-icon-btn" id="cmdOpenBtn" aria-label="Search doctors, rates, and pages">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
                 <span class="hide-label-sm">Search</span><span class="kbd-hint">Ctrl K</span>
               </button>
-              <button type="button" class="header-icon-btn" data-theme-toggle aria-label="Toggle color theme"></button>
               <span class="header-divider" aria-hidden="true"></span>
               <div class="header-social" aria-label="Social media links">
-                <a href="https://wa.me/910045000911" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
-                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn instagram" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg></a>
-                <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn facebook" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-                <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="social-btn youtube" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+                <a href="https://wa.me/910045000911" target="_blank" rel="noopener noreferrer" class="social-brand-btn social-wa" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#fff" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 5.4c-3.64 0-6.6 2.96-6.6 6.6 0 1.16.3 2.3.88 3.3L5.4 18.7l3.48-.91a6.57 6.57 0 0 0 3.17.81h.01c3.64 0 6.6-2.96 6.6-6.6 0-1.76-.69-3.42-1.93-4.67a6.56 6.56 0 0 0-4.68-1.93zm0 11.88a5.28 5.28 0 0 1-2.7-.74l-.19-.11-2.06.54.55-2.01-.12-.2a5.28 5.28 0 1 1 4.52 2.52z"/></svg></a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-brand-btn social-ig" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igGradF" cx="30%" cy="107%" r="150%"><stop offset="0%" stop-color="#fdf497"/><stop offset="5%" stop-color="#fdf497"/><stop offset="45%" stop-color="#fd5949"/><stop offset="60%" stop-color="#d6249f"/><stop offset="90%" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="7" fill="url(#igGradF)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.1" cy="7.9" r="1" fill="#fff"/></svg></a>
+                <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="social-brand-btn social-fb" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M13.5 19v-6.3h2.1l.32-2.46H13.5V8.67c0-.71.2-1.2 1.22-1.2H16V5.26c-.22-.03-.99-.1-1.88-.1-1.86 0-3.13 1.13-3.13 3.22v1.86H8.88v2.46h2.11V19h2.51z"/></svg></a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="social-brand-btn social-yt" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0000"/><path fill="#fff" d="M10 8.8 15.8 12 10 15.2V8.8z"/></svg></a>
               </div>
               <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
