@@ -5,18 +5,201 @@
    (desktop hover/click dropdown + mobile accordion submenu).
    ===================================================================== */
 
-/* Keep 7-item navbar crisp & single-line on laptops/desktops */
-.main-nav {
-  gap: 0.1rem;
+/* Balanced 3-zone executive header: Left Brand | Centered Bold Nav | Right Controls + Social */
+.site-header .header-inner {
+  max-width: 100%;
+  padding-inline: clamp(1rem, 2.8vw, 2.75rem);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(1rem, 2vw, 2rem);
 }
 
-.main-nav .nav-link {
-  padding: 0.48rem 0.64rem;
-  font-size: 0.84rem;
+.site-header .brand-name {
+  font-weight: 800;
+  color: #052028;
+  font-size: 1.06rem;
+}
+
+.site-header .brand-sub {
+  font-weight: 600;
+  color: #35525a;
+}
+
+.site-header .main-nav {
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+  margin: 0;
+}
+
+.site-header .main-nav .nav-link {
+  padding: 0.52rem 0.88rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #082830;
+  letter-spacing: -0.01em;
+  border-radius: 10px;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.site-header .main-nav .nav-link:hover {
+  background: #e1f1f3;
+  color: #04323c;
+}
+
+.site-header .main-nav .nav-link.active {
+  background: #074452;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(7, 68, 82, 0.24);
+}
+
+.site-header .header-actions {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+}
+
+.site-header .header-icon-btn {
+  border-color: #9eb6be;
+  color: #082830;
+  font-weight: 700;
+}
+
+.site-header .header-icon-btn:hover {
+  border-color: #074452;
+  color: #074452;
+  background: #eef6f7;
+}
+
+.site-header .kbd-hint {
+  color: #2c4a52;
+  font-weight: 700;
+  border-color: #b7cbd1;
+  background: #edf3f5;
+}
+
+.header-divider {
+  width: 1.5px;
+  height: 26px;
+  background: #b7cbd1;
+  margin-inline: 0.3rem;
+  flex-shrink: 0;
+}
+
+.header-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+}
+
+.social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid #9eb6be;
+  background: #ffffff;
+  color: #082830;
+  display: grid;
+  place-items: center;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+
+.social-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 2.1;
+}
+
+.social-btn:hover {
+  transform: translateY(-2px);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 7px 16px rgba(0, 0, 0, 0.2);
+}
+
+.social-btn.whatsapp:hover { background: #16a34a; }
+.social-btn.instagram:hover { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
+.social-btn.facebook:hover { background: #1877f2; }
+.social-btn.youtube:hover { background: #dc2626; }
+
+/* Dark Mode crisp overrides */
+html[data-theme="dark"] .site-header .brand-name {
+  color: #f0f9fb;
+}
+
+html[data-theme="dark"] .site-header .brand-sub {
+  color: #9ec0c8;
+}
+
+html[data-theme="dark"] .site-header .main-nav .nav-link {
+  color: #e4f3f6;
+}
+
+html[data-theme="dark"] .site-header .main-nav .nav-link:hover {
+  background: rgba(45, 212, 191, 0.16);
+  color: #7df2df;
+}
+
+html[data-theme="dark"] .site-header .main-nav .nav-link.active {
+  background: rgba(45, 212, 191, 0.22);
+  color: #5eead4;
+  box-shadow: inset 0 0 0 1.5px rgba(94, 234, 212, 0.45);
+}
+
+html[data-theme="dark"] .site-header .header-icon-btn {
+  border-color: rgba(148, 210, 219, 0.34);
+  color: #e4f3f6;
+  background: #0b2630;
+}
+
+html[data-theme="dark"] .site-header .header-icon-btn:hover {
+  border-color: #5eead4;
+  color: #5eead4;
+}
+
+html[data-theme="dark"] .site-header .kbd-hint {
+  color: #cce6eb;
+  border-color: rgba(148, 210, 219, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+html[data-theme="dark"] .header-divider {
+  background: rgba(148, 210, 219, 0.28);
+}
+
+html[data-theme="dark"] .social-btn {
+  background: #0b2630;
+  border-color: rgba(148, 210, 219, 0.34);
+  color: #e4f3f6;
+}
+
+@media (max-width: 1280px) {
+  .header-social,
+  .header-divider {
+    display: none;
+  }
+}
+
+.mobile-social-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--color-border);
 }
 
 @media (max-width: 1120px) {
-  .main-nav {
+  .site-header .header-inner {
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+  }
+
+  .site-header .main-nav {
     display: none;
   }
 
@@ -176,6 +359,15 @@ html[data-theme="dark"] .dropdown-item:hover {
 .mobile-submenu-list a:hover {
   background: var(--color-primary-soft);
   color: var(--color-primary);
+}
+
+html[data-theme="dark"] .mobile-submenu-list a {
+  color: #cfe6eb;
+}
+
+html[data-theme="dark"] .mobile-submenu-list a:hover {
+  background: rgba(45, 212, 191, 0.16);
+  color: #5eead4;
 }
 
 /* Stock status dot badges */

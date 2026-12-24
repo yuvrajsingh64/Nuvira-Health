@@ -105,43 +105,131 @@ window.MedLayout = {
     }
   },
 
-  renderFallback(topRoot, footerRoot, activePageId) {
-    const cfg = window.HOSPITAL_CONFIG;
-    const { escapeHtml, icon, telHref } = window.MedUtils;
+  renderFallback(topRoot, footerRoot) {
     if (topRoot && !topRoot.innerHTML.trim()) {
-      const links = cfg.navItems
-        .map(
-          (i) =>
-            `<a href="${escapeHtml(i.href)}" class="nav-link${i.id === activePageId ? " active" : ""}" data-page="${escapeHtml(i.id)}">${escapeHtml(i.label)}</a>`
-        )
-        .join("");
       topRoot.innerHTML = `
-        <header class="site-header">
-          <div class="container header-inner">
-            <a href="index.html" class="brand">
-              <span class="brand-mark brand-mark-creative">${icon("cross")}</span>
-              <span class="brand-text">
-                <span class="brand-name">${escapeHtml(cfg.shortName)}</span>
-                <span class="brand-sub">Health Institute</span>
-              </span>
-            </a>
-            <nav class="main-nav" aria-label="Primary Navigation">${links}</nav>
-            <div class="header-actions">
-              <button type="button" class="header-icon-btn" id="cmdOpenBtn" aria-label="Search">${icon("search")}<span class="hide-label-sm">Search</span><span class="kbd-hint">Ctrl K</span></button>
-              <button type="button" class="header-icon-btn" data-theme-toggle aria-label="Toggle color theme"></button>
-              <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer">${icon("menu")}</button>
+        <a href="#main-content" class="skip-link">Skip to main content</a>
+        <div class="emergency-bar">
+          <div class="container emergency-bar-inner">
+            <div class="emergency-bar-group">
+              <span class="emergency-bar-item"><span class="pulse-dot" aria-hidden="true"></span><span>24×7 Emergency:</span><a href="tel:+910045000911" class="tabular">+91 00 4500 0911</a></span>
+              <span class="emergency-bar-item hide-mobile"><span>Ambulance:</span><a href="tel:+910045000912" class="tabular">+91 00 4500 0912</a></span>
+            </div>
+            <div class="emergency-bar-group hide-mobile">
+              <span class="emergency-bar-item"><span>OPD: Mon – Sat: 9:00 AM – 8:00 PM | Sun: 10:00 AM – 2:00 PM</span></span>
             </div>
           </div>
-          <div class="mobile-drawer" id="mobileDrawer"><nav class="mobile-nav-list">${links}</nav></div>
+        </div>
+        <header class="site-header">
+          <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="Nuvira Health Institute Home">
+              <span class="brand-mark brand-mark-creative">
+                <svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="18" cy="18" r="13.5" stroke="rgba(255,255,255,0.34)" stroke-width="1.6"/><path d="M15.5 8.5h5v7h7v5h-7v7h-5v-7h-7v-5h7z" fill="#ffffff"/><circle cx="18" cy="18" r="2.2" fill="#0f766e"/></svg>
+              </span>
+              <span class="brand-text"><span class="brand-name">Nuvira Health</span><span class="brand-sub">Health Institute</span></span>
+            </a>
+            <nav class="main-nav" aria-label="Primary Navigation">
+              <a href="index.html" class="nav-link" data-page="home">Home</a>
+              <a href="doctors.html" class="nav-link" data-page="doctors">Doctors</a>
+              <div class="nav-dropdown" id="licenseDropdown">
+                <button type="button" class="nav-link nav-dropdown-trigger" data-page="license" id="licenseDropdownBtn" aria-expanded="false" aria-haspopup="true">
+                  <span>License</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="nav-dropdown-menu" role="menu">
+                  <a href="license.html#drug-license" class="dropdown-item" role="menuitem"><strong>Drug License Number</strong><span class="tabular">DL/DEMO/20/2026/00412 · Form 20/21/20B</span></a>
+                  <a href="license.html#license-name" class="dropdown-item" role="menuitem"><strong>License Name</strong><span>Nuvira Health Care Pharmacy &amp; Medical Store</span></a>
+                  <a href="license.html#address" class="dropdown-item" role="menuitem"><strong>Address</strong><span>Ground Floor, Wing A, 24 Civic Green Blvd</span></a>
+                </div>
+              </div>
+              <a href="pharmacist.html" class="nav-link" data-page="pharmacist">Pharmacist</a>
+              <a href="stock.html" class="nav-link" data-page="stock">Stock Update</a>
+              <a href="qr.html" class="nav-link" data-page="qr">Website QR</a>
+              <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+              <button type="button" class="header-icon-btn" id="cmdOpenBtn" aria-label="Search doctors, rates, and pages">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                <span class="hide-label-sm">Search</span><span class="kbd-hint">Ctrl K</span>
+              </button>
+              <button type="button" class="header-icon-btn" data-theme-toggle aria-label="Toggle color theme"></button>
+              <span class="header-divider" aria-hidden="true"></span>
+              <div class="header-social" aria-label="Social media links">
+                <a href="https://wa.me/910045000911" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn instagram" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg></a>
+                <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn facebook" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="social-btn youtube" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+              </div>
+              <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="mobile-drawer" id="mobileDrawer">
+            <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+              <a href="index.html" class="nav-link" data-page="home">Home</a>
+              <a href="doctors.html" class="nav-link" data-page="doctors">Doctors</a>
+              <div class="mobile-submenu-group" id="mobileLicenseGroup">
+                <button type="button" class="nav-link mobile-submenu-trigger" id="mobileLicenseToggle" data-page="license" aria-expanded="false"><span>License</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+                <div class="mobile-submenu-list">
+                  <a href="license.html#drug-license">Drug License Number</a>
+                  <a href="license.html#license-name">License Name</a>
+                  <a href="license.html#address">Address</a>
+                </div>
+              </div>
+              <a href="pharmacist.html" class="nav-link" data-page="pharmacist">Pharmacist</a>
+              <a href="stock.html" class="nav-link" data-page="stock">Stock Update</a>
+              <a href="qr.html" class="nav-link" data-page="qr">Website QR</a>
+              <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+            </nav>
+          </div>
         </header>`;
     }
     if (footerRoot && !footerRoot.innerHTML.trim()) {
       footerRoot.innerHTML = `
         <footer class="site-footer">
           <div class="container">
+            <div class="footer-main">
+              <div>
+                <a href="index.html" class="brand footer-brand">
+                  <span class="brand-mark brand-mark-creative"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="18" cy="18" r="13.5" stroke="rgba(255,255,255,0.34)" stroke-width="1.6"/><path d="M15.5 8.5h5v7h7v5h-7v7h-5v-7h-7v-5h7z" fill="#ffffff"/><circle cx="18" cy="18" r="2.2" fill="#0f766e"/></svg></span>
+                  <span class="brand-text"><span class="brand-name">Nuvira Health Institute</span><span class="brand-sub">Open Clinical Transparency</span></span>
+                </a>
+                <p class="footer-desc">24 Civic Green Boulevard, Sector 12, Harborview Park, Westbridge – 410001.<br /><span style="color:#99f6e4;font-weight:600;">Drug License: DL/DEMO/20/2026/00412</span></p>
+                <p class="xs" style="color:rgba(255,255,255,0.62);margin-top:0.65rem;">Emergency &amp; Pharmacy: Open 24×7 · OPD: Mon–Sat, 9 AM – 8 PM</p>
+              </div>
+              <div>
+                <div class="footer-title">Quick Links</div>
+                <ul class="footer-links">
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="doctors.html">Doctors</a></li>
+                  <li><a href="pharmacist.html">Pharmacist</a></li>
+                  <li><a href="stock.html">Stock Update</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                </ul>
+              </div>
+              <div>
+                <div class="footer-title">License</div>
+                <ul class="footer-links">
+                  <li><a href="license.html#drug-license">Drug License Number</a></li>
+                  <li><a href="license.html#license-name">License Name</a></li>
+                  <li><a href="license.html#address">Registered Address</a></li>
+                  <li><a href="qr.html">Website QR Code</a></li>
+                </ul>
+              </div>
+              <div>
+                <div class="footer-title">24×7 Contact</div>
+                <div class="footer-contact-line"><a href="tel:+910045000911" class="tabular">+91 00 4500 0911</a></div>
+                <div class="footer-contact-line"><a href="mailto:care@nuvira-health.example">care@nuvira-health.example</a></div>
+                <a href="qr.html" class="footer-qr-card" style="margin-top:0.85rem;padding:0.5rem 0.7rem;max-width:210px;border-radius:12px;">
+                  <img src="assets/website-qr.png" alt="Website QR" width="52" height="52" style="width:52px;height:52px;border-radius:7px;" />
+                  <div><strong style="font-size:0.78rem;margin:0;">Scan Website QR</strong><span style="font-size:0.68rem;">Open on mobile →</span></div>
+                </a>
+              </div>
+            </div>
             <div class="footer-bottom">
-              <span>© ${new Date().getFullYear()} ${escapeHtml(cfg.name)}.</span>
-              <span>Emergency: <a href="${telHref(cfg.phoneEmergency)}" style="color:#fff;">${escapeHtml(cfg.phoneEmergency)}</a></span>
+              <span>© 2026 Nuvira Health Institute. All rights reserved.</span>
+              <span>Factual hospital &amp; pharmacy information only.</span>
             </div>
           </div>
         </footer>`;
