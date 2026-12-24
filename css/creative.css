@@ -653,17 +653,31 @@ html[data-theme="dark"] .dock-shell {
 .wing-highlights {
   list-style: none;
   padding: 0;
+  margin: 1rem 0 0;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.55rem 0.9rem;
-  font-size: var(--text-xs);
-  color: rgba(226, 244, 247, 0.86);
+  gap: 0.65rem 0.85rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: rgba(232, 246, 249, 0.92);
 }
 
 .wing-highlights li {
   display: flex;
-  gap: 0.45rem;
   align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(148, 210, 219, 0.12);
+}
+
+.wing-highlights li svg {
+  width: 18px;
+  height: 18px;
+  color: #2dd4bf;
+  flex-shrink: 0;
+  margin-top: 0.12rem;
 }
 
 /* ---------- Interactive Stay & Test Cost Estimator ---------- */
